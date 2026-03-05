@@ -23,4 +23,10 @@ public class Main {
         }
         System.out.println("A soma ultrapassou 50 no número "+n+". Soma total: "+total);
     }
+
+    public static void imprimirNumerosPares(int limite){
+        for (int i = 2; i <= limite; i += 2) {
+            System.out.println(i);
+        }
+    }
 }
