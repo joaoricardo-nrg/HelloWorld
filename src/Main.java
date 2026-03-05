@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-
+        // Projetos de Estudos - HelloWorld
         //parte 1
         for (int i = 1; i <= 10 ; i++) {
             System.out.println("7 X "+i+" = "+(7*i));
